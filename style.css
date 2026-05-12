@@ -1,0 +1,331 @@
+/* ========================================
+   Styles Header et Footer - B-Computer
+   ======================================== */
+
+/* Header Styles */
+.site-header {
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+    padding: 15px 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.logo a {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: #fff;
+}
+
+.logo-icon {
+    font-size: 32px;
+    margin-right: 10px;
+}
+
+.logo-text {
+    font-size: 24px;
+    font-weight: bold;
+    color: #00d4ff;
+}
+
+/* Search Bar */
+.search-bar {
+    flex: 1;
+    max-width: 400px;
+    margin: 0 20px;
+}
+
+.search-bar form {
+    display: flex;
+    width: 100%;
+}
+
+.search-bar input {
+    flex: 1;
+    padding: 12px 15px;
+    border: none;
+    border-radius: 25px 0 0 25px;
+    font-size: 14px;
+    outline: none;
+}
+
+.search-bar button {
+    width: auto;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 0 25px 25px 0;
+    background: #00d4ff;
+    color: #1a1a2e;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.search-bar button:hover {
+    background: #00b8e6;
+}
+
+/* Navigation */
+.header-nav {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.nav-link {
+    color: #fff;
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    font-size: 14px;
+}
+
+.nav-link:hover {
+    background: rgba(255,255,255,0.1);
+    color: #00d4ff;
+}
+
+.btn-login {
+    background: #00d4ff;
+    color: #1a1a2e !important;
+    font-weight: bold;
+}
+
+.btn-login:hover {
+    background: #00b8e6;
+}
+
+.btn-register {
+    background: transparent;
+    border: 2px solid #00d4ff;
+    color: #00d4ff !important;
+}
+
+.btn-register:hover {
+    background: #00d4ff;
+    color: #1a1a2e !important;
+}
+
+.btn-logout {
+    background: #ff4757;
+    color: #fff !important;
+}
+
+.btn-logout:hover {
+    background: #ff3344;
+}
+
+.btn-admin {
+    background: #ffa502;
+    color: #1a1a2e !important;
+    font-weight: bold;
+}
+
+.user-greeting {
+    color: #00d4ff;
+    font-size: 14px;
+}
+
+/* Main Content */
+.main-content {
+    min-height: calc(100vh - 250px);
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+/* Footer Styles */
+.site-footer {
+    background: #1a1a2e;
+    color: #fff;
+    padding: 40px 0 0;
+    margin-top: 50px;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.footer-section h3 {
+    color: #00d4ff;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.footer-section h4 {
+    color: #fff;
+    font-size: 18px;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #00d4ff;
+    padding-bottom: 10px;
+    display: inline-block;
+}
+
+.footer-section p {
+    color: #ccc;
+    line-height: 1.6;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section ul li {
+    margin-bottom: 10px;
+    color: #ccc;
+}
+
+.footer-section a {
+    color: #ccc;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-section a:hover {
+    color: #00d4ff;
+}
+
+.social-links {
+    display: flex;
+    gap: 15px;
+}
+
+.social-links a {
+    display: inline-block;
+    padding: 8px 15px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.social-links a:hover {
+    background: #00d4ff;
+    color: #1a1a2e;
+}
+
+.footer-bottom {
+    background: #0f0f1a;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+.footer-bottom p {
+    margin: 0;
+    color: #888;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .header-container {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .search-bar {
+        width: 100%;
+        max-width: 100%;
+        margin: 10px 0;
+    }
+    
+    .header-nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    .footer-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ========================================
+   Styles existants (formulaires, etc.)
+   ======================================== */
+
+.container {
+    max-width: 450px;
+    margin: 50px auto;
+    padding: 30px;
+    background: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+.form-group {
+    margin-bottom: 20px;
+}
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+button {
+    width: 100%;
+    background: #4CAF50;
+    color: white;
+    padding: 14px 24px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+}
+button:hover {
+    background: #45a049;
+}
+button:disabled {
+    background: #cccccc;
+    cursor: not-allowed;
+}
+.message {
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+}
+.error {
+    background: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+.info {
+    background: #d1ecf1;
+    color: #0c5460;
+    border: 1px solid #bee5eb;
+}
+.links {
+    margin-top: 20px;
+    text-align: center;
+}
+.links a {
+    color: #4CAF50;
+    text-decoration: none;
+}
+.links a:hover {
+    text-decoration: underline;
+}
+.attempts-info {
+    font-size: 12px;
+    color: #666;
+    margin-top: 10px;
+}
